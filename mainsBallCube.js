@@ -17,7 +17,7 @@ const editableObjects = [];
 
 const textureLoader = new THREE.TextureLoader();
 
-const skyTexture = textureLoader.load("images/Sky.jpg");
+const skyTexture = textureLoader.load("images/sky.jpg");
 
 const skyGeometry = new THREE.CylinderGeometry(
     200, 200, 200, 64, 1, true
